@@ -1,18 +1,34 @@
 /* NTRO — main.js v2 */
 
-// Mobile nav toggle
+// Navigation
 (function () {
   const toggle = document.getElementById('mobileMenuToggle');
-  const nav    = document.getElementById('mainNav');
-  if (!toggle || !nav) return;
+  const nav = document.getElementById('mainNav');
+  const services = nav.querySelector('details');
+
+  function closeMenu() {
+    nav.classList.remove('nav--open');
+    toggle.setAttribute('aria-expanded', 'false');
+    services.open = false;
+  }
+
   toggle.addEventListener('click', () => {
     const open = nav.classList.toggle('nav--open');
-    toggle.setAttribute('aria-expanded', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    if (!open) services.open = false;
   });
-  document.addEventListener('click', (e) => {
-    if (!toggle.contains(e.target) && !nav.contains(e.target)) {
-      nav.classList.remove('nav--open');
-      toggle.setAttribute('aria-expanded', 'false');
+  document.addEventListener('click', (event) => {
+    if (toggle.contains(event.target)) return;
+    if (!nav.contains(event.target) || event.target.closest('a')) closeMenu();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    if (services.open) {
+      services.open = false;
+      services.querySelector('summary').focus();
+    } else if (nav.classList.contains('nav--open')) {
+      closeMenu();
+      toggle.focus();
     }
   });
 })();
@@ -30,18 +46,6 @@
   if (!btn) return;
   window.addEventListener('scroll', () => btn.classList.toggle('visible', window.scrollY > 400), { passive: true });
   btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-})();
-
-// Cookie consent
-(function () {
-  const banner  = document.getElementById('cookieBanner');
-  const accept  = document.getElementById('cookieAccept');
-  const decline = document.getElementById('cookieDecline');
-  if (!banner) return;
-  if (localStorage.getItem('ntro_consent')) { banner.classList.add('hidden'); return; }
-  const dismiss = (val) => { localStorage.setItem('ntro_consent', val); banner.classList.add('hidden'); };
-  accept  && accept.addEventListener('click',  () => dismiss('1'));
-  decline && decline.addEventListener('click', () => dismiss('0'));
 })();
 
 // Animated counters
@@ -88,16 +92,39 @@
   });
 })();
 
-// Search form
+// Search the services described on this page.
 (function () {
   const form = document.getElementById('searchForm');
-  if (!form) return;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const q    = form.querySelector('input[type="search"]');
-    const type = form.querySelector('select');
-    if (!q || !q.value.trim()) { q && q.focus(); return; }
-    const url = `https://portal.onrc.ro/search?q=${encodeURIComponent(q.value.trim())}&type=${encodeURIComponent(type ? type.value : '')}`;
-    window.open(url, '_blank', 'noopener,noreferrer');
+  const results = document.getElementById('searchResults');
+  const status = results.querySelector('[role="status"]');
+  const list = results.querySelector('ul');
+  const input = form.querySelector('input');
+  const category = form.querySelector('select');
+  const cards = document.querySelectorAll('.svc-card');
+
+  function normalize(text) {
+    return text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  }
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const terms = normalize(input.value).trim().split(/\s+/);
+    list.replaceChildren();
+    for (const card of cards) {
+      if (category.value && card.dataset.category !== category.value) continue;
+      const text = normalize(card.textContent);
+      if (!terms.every(term => text.includes(term))) continue;
+      const link = document.createElement('a');
+      link.href = '#' + card.id;
+      link.textContent = card.querySelector('h3').textContent;
+      const item = document.createElement('li');
+      item.append(link);
+      list.append(item);
+    }
+    results.hidden = false;
+    status.textContent = list.childElementCount
+      ? status.dataset.found + ' (' + list.childElementCount + ')'
+      : status.dataset.empty;
   });
+  form.addEventListener('input', () => { results.hidden = true; });
 })();

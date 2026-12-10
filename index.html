@@ -3,18 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="National Trade Register Office (NTRO) — Romania's official authority for company registration, trade register information, insolvency proceedings, and real beneficiaries declarations." />
+  <meta name="description" content="Demonstration prototype. This site is not an official public service. National Trade Register Office." />
   <meta name="keywords" content="NTRO, ONRC, Romania trade register, company registration, insolvency bulletin, real beneficiaries, business register Romania, RECOM, InfoCert" />
-  <meta name="author" content="National Trade Register Office — Romania" />
-  <meta property="og:title" content="NTRO — National Trade Register Office Romania" />
-  <meta property="og:description" content="Official public authority for trade register management in Romania. Company registration, amendments, certificates, insolvency and UBO declarations." />
+  <meta property="og:title" content="ONRC — Demonstration prototype" />
+  <meta property="og:description" content="Demonstration prototype. This site is not an official public service." />
   <meta property="og:type" content="website" />
   <meta name="theme-color" content="#000091" />
-  <title>NTRO — National Trade Register Office | Romania</title>
+  <title>ONRC — Demonstration prototype</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="/css/style.css" />
+
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 
   <!-- SVG icon sprite -->
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
@@ -51,420 +54,198 @@
     <symbol id="i-layers"   viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
     <symbol id="i-help"     viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol>
   </svg>
-</head>
-<body>
 
-<!-- ================================================
-     GOV BANNER
-================================================ -->
-<div class="gov-banner" role="banner">
+<div class="gov-banner">
   <div class="container gov-banner__inner">
     <div class="gov-banner__identity">
-      <div class="tricolor" aria-hidden="true"><span></span><span></span><span></span></div>
+      <span class="tricolor" aria-hidden="true"><span></span><span></span><span></span></span>
       <div>
-        <div class="gov-banner__name">Romania · Ministry of Justice</div>
-        <div class="gov-banner__sub">National Trade Register Office — NTRO / ONRC</div>
+        <div class="gov-banner__name">Romania</div>
+        <div class="gov-banner__sub">Government of Romania · Ministry of Justice</div>
       </div>
-      <span class="gov-banner__sep" aria-hidden="true"></span>
-      <a href="#" class="gov-banner__link">Accessibility</a>
-      <a href="#" class="gov-banner__link">Site Map</a>
-      <a href="#" class="gov-banner__link">GDPR</a>
-      <a href="#" class="gov-banner__link">Open Data</a>
     </div>
-    <div class="gov-banner__right" role="navigation" aria-label="Language selection">
-      <a href="index.html" class="lang-btn lang-btn--active" lang="en" aria-label="English — current language">EN</a>
-      <a href="ro.html" class="lang-btn" lang="ro" aria-label="Switch to Romanian">RO</a>
-    </div>
+    <nav class="gov-banner__right" aria-label="Language">
+        <a href="/ro/" lang="ro" hreflang="ro" aria-label="Română" class="lang-btn">RO</a>
+        <a href="/en/" lang="en" hreflang="en" aria-label="English" class="lang-btn" aria-current="page">EN</a>
+    </nav>
   </div>
 </div>
 
-<!-- ================================================
-     HEADER
-================================================ -->
-<header class="header" role="banner">
+<header class="header">
   <div class="container header__inner">
-
-    <a href="/" class="logo" aria-label="NTRO — National Trade Register Office, go to homepage">
-      <div class="logo__mark" aria-hidden="true" style="background:transparent;width:40px;height:40px;display:flex;align-items:center;justify-content:center">
-        <img src="img/onrc-logo.png" alt="" width="40" height="40" style="display:block"/>
-      </div>
-      <div class="logo__text">
-        <div class="logo__acronym">NTRO</div>
-        <div class="logo__name">National Trade Register Office · Romania</div>
-      </div>
+    <a class="logo" href="/en/" aria-label="ONRC — home">
+      <img src="/img/onrc-logo.png" alt="" width="42" height="42" />
+      <span><strong class="logo__acronym">ONRC</strong><span class="logo__name">National Trade Register Office</span></span>
     </a>
-
-    <nav class="header__nav" id="mainNav" aria-label="Primary navigation">
-      <ul class="nav__list" role="list">
-
+    <nav class="header__nav" id="mainNav" aria-label="Main menu">
+      <ul class="nav__list">
         <li class="nav__item">
-          <a href="#" class="nav__link" aria-haspopup="true" aria-expanded="false">
-            About NTRO
-            <svg class="nav__chevron" aria-hidden="true"><use href="#i-chev-dn"/></svg>
-          </a>
-          <div class="nav__dropdown" role="menu">
-            <div class="nav__dropdown-header">Institution</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-bldg"/></svg>
-              <span><span class="nav__dropdown-item-label">Institutional Profile</span><span class="nav__dropdown-item-hint">Mission, mandate &amp; legal basis</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-users"/></svg>
-              <span><span class="nav__dropdown-item-label">Leadership &amp; Organisation</span><span class="nav__dropdown-item-hint">Management, org chart, departments</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg>
-              <span><span class="nav__dropdown-item-label">Territorial Offices</span><span class="nav__dropdown-item-hint">42 county-level offices</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-trend"/></svg>
-              <span><span class="nav__dropdown-item-label">Statistics &amp; Reports</span><span class="nav__dropdown-item-hint">Annual reports, open data</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-globe"/></svg>
-              <span><span class="nav__dropdown-item-label">EU &amp; International Relations</span><span class="nav__dropdown-item-hint">BRIS, e-Justice, EBR</span></span>
-            </a>
-          </div>
+          <details>
+            <summary class="nav__link">Online services <svg width="13" height="13" aria-hidden="true"><use href="#i-chev-dn"/></svg></summary>
+            <div class="nav__dropdown">
+              <a href="#services"><svg width="16" height="16" aria-hidden="true"><use href="#i-layers"/></svg> All services</a>
+              <a href="#registration"><svg width="16" height="16" aria-hidden="true"><use href="#i-file"/></svg> Registration</a>
+              <a href="#amendments"><svg width="16" height="16" aria-hidden="true"><use href="#i-pen"/></svg> Amendments</a>
+              <a href="#certificates"><svg width="16" height="16" aria-hidden="true"><use href="#i-db"/></svg> Company certificates</a>
+              <a href="#insolvency"><svg width="16" height="16" aria-hidden="true"><use href="#i-news"/></svg> Insolvency bulletin</a>
+            </div>
+          </details>
         </li>
-
-        <li class="nav__item">
-          <a href="#" class="nav__link" aria-haspopup="true" aria-expanded="false">
-            Registration
-            <svg class="nav__chevron" aria-hidden="true"><use href="#i-chev-dn"/></svg>
-          </a>
-          <div class="nav__dropdown" role="menu">
-            <div class="nav__dropdown-header">Preliminary Operations</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-search"/></svg>
-              <span><span class="nav__dropdown-item-label">Name Reservation — Natural Persons</span><span class="nav__dropdown-item-hint">PFA, II, IF name check &amp; reservation</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-search"/></svg>
-              <span><span class="nav__dropdown-item-label">Name Reservation — Legal Entities</span><span class="nav__dropdown-item-hint">SRL, SA, SNC, SCS, RA name reservation</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-shield"/></svg>
-              <span><span class="nav__dropdown-item-label">Emblem / Trademark Reservation</span><span class="nav__dropdown-item-hint">Verificare și rezervare emblemă</span></span>
-            </a>
-            <div class="nav__dropdown-header" style="margin-top:.25rem">Incorporation</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-users"/></svg>
-              <span><span class="nav__dropdown-item-label">Natural Persons</span><span class="nav__dropdown-item-hint">PFA, Individual Enterprise (II), Family Association (IF)</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-bldg"/></svg>
-              <span><span class="nav__dropdown-item-label">Legal Entities</span><span class="nav__dropdown-item-hint">SRL, SA, SRL-D, SA, SNC, SCS, RA, GIE, cooperatives, SE</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-globe"/></svg>
-              <span><span class="nav__dropdown-item-label">Branches</span><span class="nav__dropdown-item-hint">Domestic &amp; foreign company branches</span></span>
-            </a>
-          </div>
-        </li>
-
-        <li class="nav__item">
-          <a href="#" class="nav__link" aria-haspopup="true" aria-expanded="false">
-            Amendments
-            <svg class="nav__chevron" aria-hidden="true"><use href="#i-chev-dn"/></svg>
-          </a>
-          <div class="nav__dropdown" role="menu">
-            <div class="nav__dropdown-header">Mentions (Mențiuni)</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-pen"/></svg>
-              <span><span class="nav__dropdown-item-label">Natural Persons</span><span class="nav__dropdown-item-hint">Amendments for PFA, II, IF — incl. activity suspension</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-pen"/></svg>
-              <span><span class="nav__dropdown-item-label">Legal Entities</span><span class="nav__dropdown-item-hint">Directors, capital, address, object, EUID, secondary offices</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-trend"/></svg>
-              <span><span class="nav__dropdown-item-label">Capital Increase / Capital Decrease</span><span class="nav__dropdown-item-hint">Share capital modification procedures</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-layers"/></svg>
-              <span><span class="nav__dropdown-item-label">Mergers &amp; Divisions</span><span class="nav__dropdown-item-hint">Absorption, new company, total &amp; partial split</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-pen"/></svg>
-              <span><span class="nav__dropdown-item-label">Change of Legal Form</span><span class="nav__dropdown-item-hint">Transform entity type — e.g. SRL → SA</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-id"/></svg>
-              <span><span class="nav__dropdown-item-label">Real Beneficiaries — Update</span><span class="nav__dropdown-item-hint">UBO declaration modifications</span></span>
-            </a>
-            <div class="nav__dropdown-header" style="margin-top:.25rem">Closure</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-layers"/></svg>
-              <span><span class="nav__dropdown-item-label">Dissolution / Liquidation / Deregistration</span><span class="nav__dropdown-item-hint">Voluntary, judicial &amp; automatic procedures</span></span>
-            </a>
-          </div>
-        </li>
-
-        <li class="nav__item">
-          <a href="#" class="nav__link" aria-haspopup="true" aria-expanded="false">
-            Information
-            <svg class="nav__chevron" aria-hidden="true"><use href="#i-chev-dn"/></svg>
-          </a>
-          <div class="nav__dropdown" role="menu">
-            <div class="nav__dropdown-header">Documents &amp; Data</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-file"/></svg>
-              <span><span class="nav__dropdown-item-label">Certificates (Certificat Constatator)</span><span class="nav__dropdown-item-hint">Online &amp; in-person, InfoCert service</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-db"/></svg>
-              <span><span class="nav__dropdown-item-label">Trade Register Extracts</span><span class="nav__dropdown-item-hint">Extrase din Registrul Comerțului — certified copies</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-db"/></svg>
-              <span><span class="nav__dropdown-item-label">Specialised Information</span><span class="nav__dropdown-item-hint">Dări de seamă, statistical data, requests</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-id"/></svg>
-              <span><span class="nav__dropdown-item-label">Real Beneficiaries Register (RBR)</span><span class="nav__dropdown-item-hint">RBR information &amp; certified copies</span></span>
-            </a>
-            <div class="nav__dropdown-header" style="margin-top:.25rem">Forms &amp; Legislation</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-download"/></svg>
-              <span><span class="nav__dropdown-item-label">Standard Forms (Formulare Tip)</span><span class="nav__dropdown-item-hint">Downloadable application forms for all procedures</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-book"/></svg>
-              <span><span class="nav__dropdown-item-label">National Legislation</span><span class="nav__dropdown-item-hint">Romanian laws &amp; regulations governing the register</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-globe"/></svg>
-              <span><span class="nav__dropdown-item-label">EU Legislation</span><span class="nav__dropdown-item-hint">Directives, regulations &amp; e-Justice framework</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-file"/></svg>
-              <span><span class="nav__dropdown-item-label">Fees &amp; Tariffs</span></span>
-            </a>
-            <div class="nav__dropdown-header" style="margin-top:.25rem">Public Information</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-trend"/></svg>
-              <span><span class="nav__dropdown-item-label">Statistical Reports</span><span class="nav__dropdown-item-hint">Annual &amp; quarterly business demography data</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-info"/></svg>
-              <span><span class="nav__dropdown-item-label">Freedom of Information (Law 544/2001)</span><span class="nav__dropdown-item-hint">Public information requests</span></span>
-            </a>
-          </div>
-        </li>
-
-        <li class="nav__item">
-          <a href="#" class="nav__link" aria-haspopup="true" aria-expanded="false">
-            Online Services
-            <svg class="nav__chevron" aria-hidden="true"><use href="#i-chev-dn"/></svg>
-          </a>
-          <div class="nav__dropdown" role="menu">
-            <div class="nav__dropdown-header">Digital Platforms</div>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-cpu"/></svg>
-              <span><span class="nav__dropdown-item-label">My Portal</span><span class="nav__dropdown-item-hint">Applications &amp; document tracking — 24/7</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-db"/></svg>
-              <span><span class="nav__dropdown-item-label">RECOM Online</span><span class="nav__dropdown-item-hint">Trade register data subscription</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-file"/></svg>
-              <span><span class="nav__dropdown-item-label">InfoCert</span><span class="nav__dropdown-item-hint">Instant online certificates — card payment</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-news"/></svg>
-              <span><span class="nav__dropdown-item-label">BPI Online</span><span class="nav__dropdown-item-hint">Insolvency proceedings bulletin</span></span>
-            </a>
-            <a href="#" class="nav__dropdown-item" role="menuitem">
-              <svg width="16" height="16" aria-hidden="true"><use href="#i-layers"/></svg>
-              <span><span class="nav__dropdown-item-label">BERC</span><span class="nav__dropdown-item-hint">Electronic Trade Register Bulletin</span></span>
-            </a>
-          </div>
-        </li>
-
-        <li class="nav__item">
-          <a href="#" class="nav__link">Contact</a>
-        </li>
-
+        <li><a class="nav__link" href="#forms">Forms</a></li>
+        <li><a class="nav__link" href="#offices">Contact</a></li>
+        <li><a class="nav__link" href="#about">About ONRC</a></li>
       </ul>
     </nav>
-
     <div class="header__actions">
-      <a href="#" class="btn btn--ghost btn--sm" aria-label="Sign in" title="Sign in" style="padding:.4rem .5rem">
-        <svg width="16" height="16" aria-hidden="true"><use href="#i-lock"/></svg>
-      </a>
-      <a href="#" class="btn btn--primary btn--sm">
-        <svg width="14" height="14" aria-hidden="true"><use href="#i-file"/></svg>
-        Register a Company
-      </a>
-      <button class="header__mobile-toggle" id="mobileMenuToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open menu">
-        <svg width="22" height="22" aria-hidden="true"><use href="#i-menu"/></svg>
-      </button>
+      <a class="btn btn--primary btn--sm" href="https://myportal.onrc.ro/"><svg width="14" height="14" aria-hidden="true"><use href="#i-ext"/></svg> ONRC portal</a>
+      <button type="button" class="header__mobile-toggle" id="mobileMenuToggle" aria-controls="mainNav" aria-expanded="false" aria-label="Main menu"><svg width="22" height="22" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
-
   </div>
 </header>
 
-<!-- ================================================
-     SECURITY NOTICE
-================================================ -->
-<div class="notice-bar notice-bar--warn" role="note">
-  <svg width="16" height="16" aria-hidden="true"><use href="#i-alert"/></svg>
-  <span>
-    <strong>Demonstration prototype.</strong>
-    This website is not an official government service. It was built to showcase how AI coding agents can rapidly prototype modern public services.
-    The official Romanian trade register is at <strong>onrc.ro</strong>.
-  </span>
-</div>
+<main id="main">
+<aside class="prototype-notice" aria-label="Demonstration prototype">
+  <div class="container">
+    <svg width="16" height="16" aria-hidden="true"><use href="#i-info"/></svg>
+    <p><strong>Demonstration prototype.</strong> This site is not an official public service. Visit the official website at <a href="https://www.onrc.ro/">onrc.ro</a>.</p>
+  </div>
+</aside>
 
-<!-- ================================================
-     HERO
-================================================ -->
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero__grid" aria-hidden="true"></div>
   <div class="container hero__inner">
-
-    <!-- Left -->
     <div>
-      <div class="hero__ministry">
-        <img src="img/onrc-logo.png" alt="" width="18" height="18" style="display:inline-block;vertical-align:middle;margin-right:.25rem"/>
-        Ministry of Justice of Romania
+      <p class="eyebrow">National Trade Register Office</p>
+      <h1 class="hero__title" id="hero-title">Romania’s trade register, <span>online, in one place.</span></h1>
+      <p class="hero__subtitle">From reserving a business name to requesting a company certificate, find the steps and documents you need for your business.</p>
+      <form class="search-bar" id="searchForm" action="#services" role="search" aria-label="Search the service directory">
+        <select class="search-bar__select" aria-label="Category">
+          <option value="">All</option>
+          <option value="registration">Filings</option>
+          <option value="information">Information</option>
+        </select>
+        <input type="search" class="search-bar__input" aria-label="Search term" placeholder="Search services, certificates, forms…" />
+        <button type="submit" class="search-bar__btn" aria-label="Search"><svg width="16" height="16" aria-hidden="true"><use href="#i-search"/></svg></button>
+      </form>
+      <div id="searchResults" class="search-results" hidden>
+        <p role="status" data-found="Services found" data-empty="No services found. Try another term or category."></p>
+        <ul></ul>
       </div>
-
-      <h1 class="hero__title" id="hero-title">
-        National Trade<br/>
-        <span>Register Office</span>
-      </h1>
-
-      <p class="hero__subtitle">
-        The official public authority for company registration, trade register management,
-        insolvency proceedings bulletin, and beneficial ownership declarations in Romania.
-        Serving professionals, entrepreneurs, and citizens since 1990.
-      </p>
-
-      <!-- Search -->
-      <div class="hero__search-wrap">
-        <form class="search-bar" id="searchForm" role="search" aria-label="Search the trade register">
-          <select class="search-bar__select" aria-label="Search type" name="type">
-            <option value="name">Company Name</option>
-            <option value="cui">Fiscal ID (CUI/CIF)</option>
-            <option value="j">Reg. Number (J)</option>
-            <option value="pfa">Authorised Person</option>
-          </select>
-          <input type="search" class="search-bar__input"
-            placeholder="e.g. Petrom SA · J40/8229/1997 · RO1639838…"
-            aria-label="Search query" name="q" autocomplete="off" />
-          <button type="submit" class="search-bar__btn">
-            <svg width="16" height="16" aria-hidden="true"><use href="#i-search"/></svg>
-            Search
-          </button>
-        </form>
+      <div class="search-hints">
+        <span>Popular</span>
+            <a class="search-hint-tag" href="#registration">PFA</a>
+            <a class="search-hint-tag" href="#certificates">InfoCert</a>
+            <a class="search-hint-tag" href="#insolvency">BPI</a>
+            <a class="search-hint-tag" href="#ownership">Beneficial owners</a>
       </div>
-      <div class="search-hints" aria-label="Search examples">
-        <span>Examples:</span>
-        <span class="search-hint-tag">SRL / SA / PFA</span>
-        <span class="search-hint-tag">J40/ Bucharest</span>
-        <span class="search-hint-tag">RO + fiscal code</span>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#services">Explore services <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--secondary" href="#offices"><svg width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg> Find an office</a>
       </div>
-
-      <!-- Quick access -->
-      <nav class="hero__quick" aria-label="Quick service access">
-        <a href="#" class="quick-btn" aria-label="Company Registration">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-file"/></svg></span>
-          <span class="quick-btn__label">Registration</span>
-          <span class="quick-btn__sub">Incorporate a new entity</span>
-        </a>
-        <a href="#" class="quick-btn" aria-label="Amendments and Mentions">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-pen"/></svg></span>
-          <span class="quick-btn__label">Amendments</span>
-          <span class="quick-btn__sub">File a mention</span>
-        </a>
-        <a href="#" class="quick-btn" aria-label="Certificates and Information">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-db"/></svg></span>
-          <span class="quick-btn__label">Certificates</span>
-          <span class="quick-btn__sub">Get certified extracts</span>
-        </a>
-        <a href="#" class="quick-btn" aria-label="Insolvency Bulletin BPI">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-news"/></svg></span>
-          <span class="quick-btn__label">BPI</span>
-          <span class="quick-btn__sub">Insolvency bulletin</span>
-        </a>
-        <a href="#" class="quick-btn" aria-label="Real Beneficiaries Register">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-id"/></svg></span>
-          <span class="quick-btn__label">Beneficiaries</span>
-          <span class="quick-btn__sub">UBO declaration</span>
-        </a>
-        <a href="#" class="quick-btn" aria-label="Dissolution and Deregistration">
-          <span class="quick-btn__icon" aria-hidden="true"><svg width="16" height="16"><use href="#i-layers"/></svg></span>
-          <span class="quick-btn__label">Dissolution</span>
-          <span class="quick-btn__sub">Closure procedures</span>
-        </a>
+    </div>
+    <aside class="hero__panel" aria-labelledby="portal-title">
+      <div class="hero__panel-header">
+        <span class="hero__panel-icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-shield"/></svg></span>
+        <div>
+          <h2 id="portal-title">ONRC services portal</h2>
+          <p>Filings and enquiries for businesses</p>
+        </div>
+      </div>
+      <a class="btn btn--primary btn--block" href="https://myportal.onrc.ro/"><svg width="16" height="16" aria-hidden="true"><use href="#i-ext"/></svg> Open the official portal</a>
+      <nav class="hero__quick" aria-label="Quick links">
+          <a class="quick-btn" href="#registration"><svg width="18" height="18" aria-hidden="true"><use href="#i-file"/></svg> Registration</a>
+          <a class="quick-btn" href="#amendments"><svg width="18" height="18" aria-hidden="true"><use href="#i-pen"/></svg> Amendments</a>
+          <a class="quick-btn" href="#certificates"><svg width="18" height="18" aria-hidden="true"><use href="#i-db"/></svg> Company certificates</a>
+          <a class="quick-btn" href="#insolvency"><svg width="18" height="18" aria-hidden="true"><use href="#i-news"/></svg> Insolvency bulletin</a>
       </nav>
+    </aside>
+  </div>
+</section>
+
+<!-- ================================================
+     CORE SERVICES
+================================================ -->
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head section-head--row">
+      <div>
+        <div class="eyebrow">Online services</div>
+        <h2 class="section-title" id="services-title">Services for your business</h2>
+        <p class="section-subtitle">All registration, amendment, and information services managed by NTRO.</p>
+      </div>
     </div>
 
-    <!-- Right — portal cards -->
-    <aside aria-label="Online platform access">
-      <div class="hero__panel">
-        <div class="hero__panel-header">
-          <span class="hero__panel-title">Online Platforms</span>
-          <span class="hero__panel-status">
-            <span class="status-dot" aria-hidden="true"></span>
-            All systems operational
-          </span>
-        </div>
-        <nav class="portal-list">
-          <a href="#" class="portal-item" aria-label="My Portal — submit applications online">
-            <div class="portal-item__icon"><svg width="20" height="20"><use href="#i-cpu"/></svg></div>
-            <div class="portal-item__info">
-              <div class="portal-item__name">My Portal</div>
-              <div class="portal-item__desc">Applications &amp; document tracking — 24/7</div>
-            </div>
-            <svg width="16" height="16" class="portal-item__arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="#" class="portal-item" aria-label="RECOM Online — trade register data">
-            <div class="portal-item__icon"><svg width="20" height="20"><use href="#i-db"/></svg></div>
-            <div class="portal-item__info">
-              <div class="portal-item__name">RECOM Online</div>
-              <div class="portal-item__desc">Trade register data — subscription service</div>
-            </div>
-            <svg width="16" height="16" class="portal-item__arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="#" class="portal-item" aria-label="InfoCert — instant online certificates">
-            <div class="portal-item__icon"><svg width="20" height="20"><use href="#i-file"/></svg></div>
-            <div class="portal-item__info">
-              <div class="portal-item__name">InfoCert</div>
-              <div class="portal-item__desc">Certificat Constatator — instant card payment</div>
-            </div>
-            <svg width="16" height="16" class="portal-item__arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="#" class="portal-item" aria-label="BPI Online — insolvency proceedings">
-            <div class="portal-item__icon"><svg width="20" height="20"><use href="#i-news"/></svg></div>
-            <div class="portal-item__info">
-              <div class="portal-item__name">BPI Online</div>
-              <div class="portal-item__desc">Insolvency proceedings bulletin</div>
-            </div>
-            <svg width="16" height="16" class="portal-item__arrow"><use href="#i-arrow"/></svg>
-          </a>
-          <a href="#" class="portal-item" aria-label="BERC — Electronic Trade Register Bulletin">
-            <div class="portal-item__icon"><svg width="20" height="20"><use href="#i-layers"/></svg></div>
-            <div class="portal-item__info">
-              <div class="portal-item__name">BERC</div>
-              <div class="portal-item__desc">Electronic Trade Register Bulletin</div>
-            </div>
-            <svg width="16" height="16" class="portal-item__arrow"><use href="#i-arrow"/></svg>
-          </a>
-        </nav>
-        <div class="hero__panel-footer">
-          <div class="trust-item"><svg width="12" height="12"><use href="#i-check"/></svg>EU BRIS</div>
-          <div class="trust-item"><svg width="12" height="12"><use href="#i-check"/></svg>eIDAS</div>
-          <div class="trust-item"><svg width="12" height="12"><use href="#i-check"/></svg>ISO 27001</div>
-          <div class="trust-item"><svg width="12" height="12"><use href="#i-check"/></svg>GDPR</div>
-          <div class="trust-item"><svg width="12" height="12"><use href="#i-check"/></svg>NIS2</div>
-        </div>
-      </div>
-    </aside>
+    <div class="services-grid" role="list">
 
+      <article class="svc-card" id="registration" data-category="registration" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--blue" aria-hidden="true"><svg width="24" height="24"><use href="#i-file"/></svg></div>
+        <h3 class="svc-card__title">Company Registration (Înmatriculări)</h3>
+        <p class="svc-card__desc">Register a new legal entity — SRL, SA, SRL-D (Starter SRL), SNC, SCS, RA, GIE, cooperative, SE (Societas Europaea). Includes natural persons: PFA, Individual Enterprise (II), Family Association (IF). Full online processing via My Portal.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--online">Online</span>
+        </div>
+      </article>
+
+      <article class="svc-card" id="amendments" data-category="registration" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--navy" aria-hidden="true"><svg width="24" height="24"><use href="#i-pen"/></svg></div>
+        <h3 class="svc-card__title">Amendments &amp; Mentions (Mențiuni)</h3>
+        <p class="svc-card__desc">File mention registrations for changes to company data: directors, address, share capital (increase or decrease), statutory objects, secondary offices, EUID allocation, change of legal form, mergers, divisions, and activity suspension for PFA/II/IF.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--online">Online</span>
+        </div>
+      </article>
+
+      <article class="svc-card" id="deregistration" data-category="registration" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--slate" aria-hidden="true"><svg width="24" height="24"><use href="#i-layers"/></svg></div>
+        <h3 class="svc-card__title">Dissolution, Liquidation &amp; Deregistration</h3>
+        <p class="svc-card__desc">Procedures for voluntary simultaneous dissolution &amp; liquidation, voluntary dissolution with appointed liquidator, judicial dissolution, dissolution by court decision, and automatic deregistration.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="svc-card" id="certificates" data-category="information" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--blue" aria-hidden="true"><svg width="24" height="24"><use href="#i-db"/></svg></div>
+        <h3 class="svc-card__title">Certificates &amp; Specialised Information</h3>
+        <p class="svc-card__desc">The <em>Certificat Constatator</em> (company status extract), Trade Register Extracts (<em>Extrase din RC</em>), certified copies of registered documents, and specialised information requests. Available online via InfoCert — instant delivery, card payment.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--online">Instant</span>
+        </div>
+      </article>
+
+      <article class="svc-card" id="insolvency" data-category="information" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--gold" aria-hidden="true"><svg width="24" height="24"><use href="#i-news"/></svg></div>
+        <h3 class="svc-card__title">Insolvency Proceedings Bulletin (BPI)</h3>
+        <p class="svc-card__desc">Official bulletin for publishing and searching insolvency, reorganisation, and bankruptcy notices. Practitioners can publish directly online; public access is free. Integrated with the EU e-Justice insolvency portal.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--eu">EU</span>
+        </div>
+      </article>
+
+      <article class="svc-card" id="ownership" data-category="information" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--green" aria-hidden="true"><svg width="24" height="24"><use href="#i-id"/></svg></div>
+        <h3 class="svc-card__title">Real Beneficiaries Register (RBR)</h3>
+        <p class="svc-card__desc">Submit, update, or consult Ultimate Beneficial Owner (UBO) declarations as required by Law 129/2019 (AML). Declarations accepted by electronic means with e-signature, or by post. Copies and information available online.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--online">Online</span>
+        </div>
+      </article>
+
+      <article class="svc-card" id="forms" data-category="information" role="listitem" tabindex="-1">
+        <div class="svc-card__icon ico--slate" aria-hidden="true"><svg width="24" height="24"><use href="#i-download"/></svg></div>
+        <h3 class="svc-card__title">Standard Forms (Formulare Tip)</h3>
+        <p class="svc-card__desc">Downloadable application forms for all NTRO procedures — registration, amendments, dissolution, UBO declarations, and information requests. Forms are provided in PDF and DOCX format, updated to current legislation.</p>
+        <div class="svc-card__footer">
+          <a href="https://myportal.onrc.ro/" class="svc-card__link">Open the ONRC portal <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
+          <span class="badge badge--online">Free</span>
+        </div>
+      </article>
+
+    </div>
   </div>
 </section>
 
@@ -494,101 +275,8 @@
       <div class="stat-item__label">Archived Documents</div>
     </div>
   </div>
-  <p class="container" style="margin-top:1rem; font-size:.75rem; color:var(--slate-500); text-align:center">
-    Figures shown are illustrative and provided for demonstration purposes only.
-  </p>
+  <p class="stats-note">Illustrative figures for this prototype.</p>
 </div>
-
-<!-- ================================================
-     CORE SERVICES
-================================================ -->
-<section class="section" id="services" aria-labelledby="services-title">
-  <div class="container">
-    <div class="section-head section-head--row">
-      <div>
-        <div class="eyebrow">Core Services</div>
-        <h2 class="section-title" id="services-title">Trade Register Operations</h2>
-        <p class="section-subtitle">All registration, amendment, and information services managed by NTRO.</p>
-      </div>
-      <a href="#" class="btn btn--ghost" style="flex-shrink:0">
-        Full Service Index <svg width="14" height="14"><use href="#i-arrow"/></svg>
-      </a>
-    </div>
-
-    <div class="services-grid" role="list">
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--blue" aria-hidden="true"><svg width="24" height="24"><use href="#i-file"/></svg></div>
-        <h3 class="svc-card__title">Company Registration (Înmatriculări)</h3>
-        <p class="svc-card__desc">Register a new legal entity — SRL, SA, SRL-D (Starter SRL), SNC, SCS, RA, GIE, cooperative, SE (Societas Europaea). Includes natural persons: PFA, Individual Enterprise (II), Family Association (IF). Full online processing via My Portal.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">Start Registration <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--online">Online</span>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--navy" aria-hidden="true"><svg width="24" height="24"><use href="#i-pen"/></svg></div>
-        <h3 class="svc-card__title">Amendments &amp; Mentions (Mențiuni)</h3>
-        <p class="svc-card__desc">File mention registrations for changes to company data: directors, address, share capital (increase or decrease), statutory objects, secondary offices, EUID allocation, change of legal form, mergers, divisions, and activity suspension for PFA/II/IF.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">File a Mention <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--online">Online</span>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--slate" aria-hidden="true"><svg width="24" height="24"><use href="#i-layers"/></svg></div>
-        <h3 class="svc-card__title">Dissolution, Liquidation &amp; Deregistration</h3>
-        <p class="svc-card__desc">Procedures for voluntary simultaneous dissolution &amp; liquidation, voluntary dissolution with appointed liquidator, judicial dissolution, dissolution by court decision, and automatic deregistration.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">View Procedures <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--blue" aria-hidden="true"><svg width="24" height="24"><use href="#i-db"/></svg></div>
-        <h3 class="svc-card__title">Certificates &amp; Specialised Information</h3>
-        <p class="svc-card__desc">The <em>Certificat Constatator</em> (company status extract), Trade Register Extracts (<em>Extrase din RC</em>), certified copies of registered documents, and specialised information requests. Available online via InfoCert — instant delivery, card payment.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">Order Certificate <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--online">Instant</span>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--gold" aria-hidden="true"><svg width="24" height="24"><use href="#i-news"/></svg></div>
-        <h3 class="svc-card__title">Insolvency Proceedings Bulletin (BPI)</h3>
-        <p class="svc-card__desc">Official bulletin for publishing and searching insolvency, reorganisation, and bankruptcy notices. Practitioners can publish directly online; public access is free. Integrated with the EU e-Justice insolvency portal.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">Search BPI <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--eu">EU</span>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--green" aria-hidden="true"><svg width="24" height="24"><use href="#i-id"/></svg></div>
-        <h3 class="svc-card__title">Real Beneficiaries Register (RBR)</h3>
-        <p class="svc-card__desc">Submit, update, or consult Ultimate Beneficial Owner (UBO) declarations as required by Law 129/2019 (AML). Declarations accepted by electronic means with e-signature, or by post. Copies and information available online.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">Manage UBO <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--online">Online</span>
-        </div>
-      </article>
-
-      <article class="svc-card" role="listitem" tabindex="0">
-        <div class="svc-card__icon ico--slate" aria-hidden="true"><svg width="24" height="24"><use href="#i-download"/></svg></div>
-        <h3 class="svc-card__title">Standard Forms (Formulare Tip)</h3>
-        <p class="svc-card__desc">Downloadable application forms for all NTRO procedures — registration, amendments, dissolution, UBO declarations, and information requests. Forms are provided in PDF and DOCX format, updated to current legislation.</p>
-        <div class="svc-card__footer">
-          <a href="#" class="svc-card__link">Download Forms <svg width="12" height="12"><use href="#i-arrow"/></svg></a>
-          <span class="badge badge--online">Free</span>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
 
 <!-- ================================================
      PRELIMINARY OPERATIONS
@@ -863,7 +551,7 @@
     <div>
       <div class="eyebrow">About NTRO</div>
       <div style="display:flex;align-items:center;gap:1rem;margin-bottom:.75rem">
-        <img src="img/onrc-logo.png" alt="Registrul Comerțului emblem" width="64" height="64" style="display:block;flex-shrink:0"/>
+        <img src="/img/onrc-logo.png" alt="Registrul Comerțului emblem" width="64" height="64" style="display:block;flex-shrink:0"/>
         <h2 class="section-title" id="about-title" style="margin-bottom:0">Romania's Official Trade Register Authority</h2>
       </div>
       <p style="font-size:1rem;color:var(--g600);line-height:1.8;margin-bottom:1.25rem">
@@ -947,7 +635,7 @@
     <div class="section-head section-head--row">
       <div>
         <div class="eyebrow">Network Coverage</div>
-        <h2 class="section-title" id="offices-title">42 Offices Across Romania</h2>
+        <h2 class="section-title" id="offices-title">Trade register offices</h2>
         <p class="section-subtitle">One office per county, adjacent to the local Tribunal. Open Mon–Fri, 08:30–16:30.</p>
       </div>
       <a href="#" class="btn btn--secondary" style="flex-shrink:0">
@@ -1012,164 +700,63 @@
   </div>
 </section>
 
-<!-- ================================================
-     CTA
-================================================ -->
-<section class="section" aria-labelledby="cta-title">
-  <div class="container container--narrow">
-    <div class="cta-band">
-      <div style="position:relative;z-index:1">
-        <h2 class="cta-band__title" id="cta-title">Ready to Register Your Business in Romania?</h2>
-        <p class="cta-band__sub">
-          Complete the entire incorporation process online from your browser.
-          Authenticate with a qualified electronic signature or Romanian eID card.
-          Processing times vary by application type and completeness of the file.
-          Documents carry full legal validity across the EU.
-        </p>
-      </div>
-      <div class="cta-band__actions">
-        <a href="#" class="btn btn--white btn--xl">
-          <svg width="18" height="18"><use href="#i-file"/></svg>
-          Register Online
-        </a>
-        <a href="#" class="btn btn--white-outline btn--xl">
-          <svg width="18" height="18"><use href="#i-help"/></svg>
-          Get Assistance
-        </a>
-      </div>
+<section class="help-band" aria-labelledby="cta-title">
+  <div class="container cta-band">
+    <div>
+      <h2 class="cta-band__title" id="cta-title">Need help with an application?</h2>
+      <p class="cta-band__sub">Find contact details for a local office or continue to the official portal to file an application.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--white" href="#offices"><svg width="16" height="16" aria-hidden="true"><use href="#i-pin"/></svg> Find an office</a>
+      <a class="btn btn--white-outline" href="https://myportal.onrc.ro/">Official portal <svg width="16" height="16" aria-hidden="true"><use href="#i-ext"/></svg></a>
     </div>
   </div>
 </section>
+</main>
 
-<!-- ================================================
-     FOOTER
-================================================ -->
-<footer class="footer" role="contentinfo">
-  <div class="container">
-    <div class="footer__grid">
-
-      <div>
-        <div class="footer__brand-logo">
-          <div class="footer__brand-mark" style="background:transparent;padding:0">
-            <img src="img/onrc-logo.png" alt="Registrul Comerțului" width="44" height="44" style="display:block"/>
-          </div>
-          <div><div class="footer__brand-acronym">NTRO · ONRC</div><div class="footer__brand-sub">National Trade Register Office · Romania</div></div>
-        </div>
-        <p class="footer__brand-desc">
-          Official public authority under the Ministry of Justice of Romania.
-          Administering the National Trade Register, the Insolvency Proceedings Bulletin,
-          the Real Beneficiaries Register, and the Electronic Trade Register Bulletin.
-          Blvd. Unirii nr. 74, Bl. J3b, Sector 3, Bucharest 030837.
-        </p>
-        <div class="footer__social">
-          <a href="#" class="footer__social-link" aria-label="Facebook">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-          </a>
-          <a href="#" class="footer__social-link" aria-label="LinkedIn">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="#" class="footer__social-link" aria-label="YouTube">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="var(--g75)" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <nav aria-label="Services">
-        <div class="footer__col-head">Services</div>
-        <ul class="footer__col-links">
-          <li><a href="#" class="footer__col-link">Company Registration</a></li>
-          <li><a href="#" class="footer__col-link">Amendments (Mențiuni)</a></li>
-          <li><a href="#" class="footer__col-link">Dissolution &amp; Deregistration</a></li>
-          <li><a href="#" class="footer__col-link">Certificates &amp; Extracts</a></li>
-          <li><a href="#" class="footer__col-link">Insolvency Bulletin (BPI)</a></li>
-          <li><a href="#" class="footer__col-link">Real Beneficiaries (RBR)</a></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="Online platforms">
-        <div class="footer__col-head">Online Platforms</div>
-        <ul class="footer__col-links">
-          <li><a href="#" class="footer__col-link">My Portal</a></li>
-          <li><a href="#" class="footer__col-link">RECOM Online</a></li>
-          <li><a href="#" class="footer__col-link">InfoCert</a></li>
-          <li><a href="#" class="footer__col-link">BPI Online</a></li>
-          <li><a href="#" class="footer__col-link">BERC</a></li>
-          <li><a href="#" class="footer__col-link">Open Data (data.gov.ro)</a></li>
-        </ul>
-      </nav>
-
-      <nav aria-label="About NTRO">
-        <div class="footer__col-head">Institution</div>
-        <ul class="footer__col-links">
-          <li><a href="#" class="footer__col-link">Institutional Profile</a></li>
-          <li><a href="#" class="footer__col-link">Leadership</a></li>
-          <li><a href="#" class="footer__col-link">Territorial Offices</a></li>
-          <li><a href="#" class="footer__col-link">Legislation</a></li>
-          <li><a href="#" class="footer__col-link">Fees &amp; Tariffs</a></li>
-          <li><a href="#" class="footer__col-link">Annual Reports</a></li>
-          <li><a href="#" class="footer__col-link">EU &amp; International</a></li>
-        </ul>
-      </nav>
-
-      <div>
-        <div class="footer__col-head">Contact</div>
-        <ul class="footer__col-links" style="gap:.75rem">
-          <li><a href="tel:+40213160817" class="footer__col-link" style="display:flex;gap:.4rem;align-items:flex-start"><svg width="12" height="12" style="flex-shrink:0;margin-top:.2rem"><use href="#i-phone"/></svg>+40 21 316 08 17 / 18 / 24</a></li>
-          <li><a href="mailto:onrc@onrc.ro" class="footer__col-link" style="display:flex;gap:.4rem;align-items:center"><svg width="12" height="12" style="flex-shrink:0"><use href="#i-mail"/></svg>onrc@onrc.ro</a></li>
-          <li><span class="footer__col-link" style="display:flex;gap:.4rem;align-items:flex-start"><svg width="12" height="12" style="flex-shrink:0;margin-top:.2rem"><use href="#i-pin"/></svg>Blvd. Unirii 74, Bl. J3b<br/>Sector 3, Bucharest 030837</span></li>
-          <li><span class="footer__col-link">Mon–Fri · 08:30–16:30</span></li>
-          <li><a href="#" class="footer__col-link" style="display:flex;gap:.4rem;align-items:center"><svg width="12" height="12"><use href="#i-help"/></svg>Help Centre &amp; FAQ</a></li>
-        </ul>
-      </div>
-
+<footer class="footer">
+  <div class="container footer__grid">
+    <div>
+      <a class="logo" href="/en/">
+        <img src="/img/onrc-logo.png" alt="" width="42" height="42" />
+        <span><strong class="logo__acronym">ONRC</strong><span class="logo__name">National Trade Register Office</span></span>
+      </a>
+      <p class="footer__brand-desc">Demonstration prototype. This site is not an official public service.</p>
     </div>
-
-    <div class="footer__bottom">
-      <!-- Centred logo block — larger than header (header=40px, this=80px) -->
-      <div style="display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:.75rem 0 1rem;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:1rem">
-        <img src="img/onrc-logo.png" alt="Registrul Comerțului — ONRC" width="80" height="80"
-             style="display:block;filter:brightness(0) invert(1);opacity:.92"/>
-        <span style="font-size:.6875rem;font-weight:600;color:rgba(255,255,255,.45);letter-spacing:.12em;text-transform:uppercase">Registrul Comerțului · România</span>
+      <div>
+        <h2 class="footer__col-title">Services</h2>
+        <ul class="footer__col-list">
+          <li><a class="footer__col-link" href="#registration">Registration</a></li>
+          <li><a class="footer__col-link" href="#amendments">Amendments</a></li>
+          <li><a class="footer__col-link" href="#certificates">Certificates</a></li>
+          <li><a class="footer__col-link" href="#forms">Forms</a></li>
+        </ul>
       </div>
-      <div class="footer__copy">© 2026 National Trade Register Office · Romania</div>
-      <div class="footer__legal">
-        <a href="#" class="footer__legal-link">Privacy Policy</a>
-        <a href="#" class="footer__legal-link">Cookie Policy</a>
-        <a href="#" class="footer__legal-link">Accessibility Statement</a>
-        <a href="#" class="footer__legal-link">Terms of Use</a>
-        <a href="#" class="footer__legal-link">GDPR — Data Subject Rights</a>
+      <div>
+        <h2 class="footer__col-title">Information</h2>
+        <ul class="footer__col-list">
+          <li><a class="footer__col-link" href="#about">About ONRC</a></li>
+          <li><a class="footer__col-link" href="#legislation">Legislation</a></li>
+          <li><a class="footer__col-link" href="#news">News</a></li>
+          <li><a class="footer__col-link" href="#offices">Local offices</a></li>
+        </ul>
       </div>
-      <div class="footer__badges">
-        <div class="footer__badge"><svg width="12" height="12"><use href="#i-globe"/></svg>EU Member State</div>
-        <div class="footer__badge"><svg width="12" height="12"><use href="#i-shield"/></svg>gov.ro network</div>
+      <div>
+        <h2 class="footer__col-title">Official resources</h2>
+        <ul class="footer__col-list">
+          <li><a class="footer__col-link" href="https://www.onrc.ro/">ONRC website</a></li>
+          <li><a class="footer__col-link" href="https://myportal.onrc.ro/">Services portal</a></li>
+          <li><a class="footer__col-link" href="mailto:onrc@onrc.ro">onrc@onrc.ro</a></li>
+        </ul>
       </div>
-    </div>
   </div>
 </footer>
-
-<!-- Cookie Banner -->
-<div class="cookie-banner" id="cookieBanner" role="dialog" aria-modal="true" aria-label="Cookie consent">
-  <svg width="22" height="22" class="cookie-banner__icon"><use href="#i-cookie"/></svg>
-  <p class="cookie-banner__text">
-    We use cookies to enhance your experience and measure site usage. See our <a href="#">Cookie Policy</a> and <a href="#">Privacy Policy</a>.
-  </p>
-  <div class="cookie-banner__actions">
-    <button class="btn btn--ghost btn--sm" id="cookieDecline">Decline</button>
-    <button class="btn btn--primary btn--sm" id="cookieAccept">Accept</button>
-  </div>
-</div>
-
-<!-- Demo badge — always visible -->
-<div class="demo-badge" role="note" aria-label="Demonstration prototype notice">
-  <svg width="13" height="13" aria-hidden="true"><use href="#i-alert"/></svg>
-  <span>Demo prototype — not an official service</span>
-</div>
 
 <!-- Scroll to top -->
 <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
   <svg width="16" height="16"><use href="#i-chev-up"/></svg>
 </button>
 
-<script src="js/main.js"></script>
+<script src="/js/main.js"></script>
 </body>
 </html>
