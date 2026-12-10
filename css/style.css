@@ -824,3 +824,15 @@ details[open] > summary svg { transform: rotate(180deg); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Office directory and linked news articles */
+.other-offices { margin-top: var(--sp4); }
+.other-offices summary { width: fit-content; color: var(--blue); cursor: pointer; font-weight: 600; }
+.other-offices[open] summary { margin-bottom: var(--sp4); }
+.archive-home { margin-left: auto; font-size: .875rem; }
+.archive { padding-block: var(--sp12); }
+.archive section { margin-top: var(--sp10); }
+.archive-story { padding-block: var(--sp5); border-bottom: var(--border); }
+.archive-story h3 { font-size: 1.125rem; color: var(--g950); }
+.archive-story p { margin-block: var(--sp2); }
+.archive-story:target { border-left: 3px solid var(--blue); padding-left: var(--sp4); }
